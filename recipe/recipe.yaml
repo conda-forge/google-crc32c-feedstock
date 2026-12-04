@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: google-crc32c
-  version: "1.9.0"
+  version: "1.9.1"
 
 package:
   name: ${{ name|lower }}
@@ -10,10 +10,10 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/${{ name[0] }}/${{ name }}/google_crc32c-${{ version }}.tar.gz
-  sha256: 7b8c84c3d159ab6817fe3f74e6e6cef099c3f95dcec3abc0d8afb1404642efbe
+  sha256: e47d676744bbfbabe31c9d05f3edb826456b0f38a2522709c10f75975c628c08
 
 build:
-  number: 1
+  number: 0
   script: ${{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
 
 requirements:
